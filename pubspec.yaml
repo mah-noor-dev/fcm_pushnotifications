@@ -1,0 +1,52 @@
+name: fcm_pushnotifications
+description: "A Flutter Firebase Push Notifications Project"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase Core (Latest)
+  firebase_core: ^3.0.0
+
+  # Cloud Firestore Database (Latest)
+  cloud_firestore: ^5.0.0
+
+  # Firebase Messaging - Push Notifications (Latest)
+  firebase_messaging: ^15.0.0
+
+  # Local Notifications
+  flutter_local_notifications: ^17.0.0
+
+  # GetX State Management
+  get: ^4.6.6
+
+  # Google Fonts
+  google_fonts: ^6.0.0
+
+  # For handling background notifications
+  workmanager: ^0.5.1
+
+  # For overlay support in notifications
+  overlay_support: ^2.0.0
+
+  # For local storage (optional)
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets for notification icons
+  assets:
+    - assets/images/

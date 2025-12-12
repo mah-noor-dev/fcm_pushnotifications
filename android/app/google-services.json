@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359804412724",
+    "project_id": "firebase-noor-notifications",
+    "storage_bucket": "firebase-noor-notifications.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359804412724:android:d8a7ee8e688f9c002c7b61",
+        "android_client_info": {
+          "package_name": "com.example.fcm_pushnotifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwL4pAXUL9gSNDlD_8-8dshvH8KTj9NyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

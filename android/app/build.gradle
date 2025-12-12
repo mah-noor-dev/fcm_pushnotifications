@@ -1,0 +1,20 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+    id "com.google.gms.google-services" // Add this line
+}
+
+android {
+    // ... your existing configuration
+
+    defaultConfig {
+        // ... your existing configuration
+        minSdkVersion 21 // Make sure it's at least 21
+    }
+}
+
+dependencies {
+    // ... your existing dependencies
+    implementation platform('com.google.firebase:firebase-bom:32.7.0') // Add this
+}
